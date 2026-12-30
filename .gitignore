@@ -1,0 +1,51 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# AI Weights & Datasets (keep folder structure, ignore large binaries)
+ai-engine/weights/*.pt
+ai-engine/weights/*.onnx
+ai-engine/weights/*.engine
+!ai-engine/weights/.gitkeep
+ai-engine/datasets/*
+!ai-engine/datasets/.gitkeep
+!ai-engine/datasets/sample/
+ai-engine/runs/
+runs/
+
+# Node / NestJS / React
+node_modules/
+backend/dist/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tsbuildinfo
+
+# Docker & Logs
+*.log
+*.cache
+tmp/
+temp/
+uploads/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

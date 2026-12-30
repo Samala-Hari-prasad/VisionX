@@ -1,0 +1,5 @@
+path: C:\Users\hp\OneDrive\Desktop\VisionX\ai-engine\datasets\sample
+train: images/train
+val: images/val
+names:
+  0: object
